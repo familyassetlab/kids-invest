@@ -1,1 +1,130 @@
-積立設定
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>積立設定</title>
+
+<style>
+
+body{
+font-family:"Yu Gothic",sans-serif;
+background:#f4f6fa;
+padding:30px;
+color:#222;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:16px;
+max-width:900px;
+margin:auto;
+box-shadow:0 0 15px rgba(0,0,0,.08);
+}
+
+h1{
+margin-bottom:30px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+td{
+padding:16px;
+border-bottom:1px solid #eee;
+}
+
+input{
+padding:10px;
+width:180px;
+}
+
+.btn{
+margin-top:30px;
+background:#2563eb;
+color:white;
+border:none;
+padding:14px 24px;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+}
+
+.back{
+display:inline-block;
+margin-bottom:20px;
+text-decoration:none;
+color:#2563eb;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a class="back" href="index.html">
+← ダッシュボードへ戻る
+</a>
+
+<div class="card">
+
+<h1>毎月積立設定</h1>
+
+<table>
+
+<tr>
+<td>毎月のお小遣い</td>
+<td><input value="3000"> 円</td>
+</tr>
+
+<tr>
+<td>毎月の積立額</td>
+<td><input value="1000"> 円</td>
+</tr>
+
+<tr>
+<td>積立日</td>
+<td><input value="25"> 日</td>
+</tr>
+
+<tr>
+<td>約定日</td>
+<td>積立日から2営業日後</td>
+</tr>
+
+</table>
+
+<h2>投資先配分</h2>
+
+<table>
+
+<tr>
+<td>オルカン</td>
+<td><input value="50"> %</td>
+</tr>
+
+<tr>
+<td>NASDAQ100</td>
+<td><input value="30"> %</td>
+</tr>
+
+<tr>
+<td>FANG+</td>
+<td><input value="20"> %</td>
+</tr>
+
+</table>
+
+<button class="btn">
+設定を保存
+</button>
+
+</div>
+
+</body>
+</html>
