@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>キッズインベスト</title>
+
+<style>
+body{
+    margin:0;
+    font-family:"Yu Gothic",sans-serif;
+    background:#f4f6fa;
+    color:#222;
+}
+
+.header{
+    background:#0f172a;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+.asset{
+    text-align:center;
+}
+
+.asset h1{
+    font-size:52px;
+    margin:0;
+    color:#0f172a;
+}
+
+.plus{
+    color:#16a34a;
+    font-weight:bold;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.chart{
+    height:300px;
+    background:
+    linear-gradient(to right,#e5e7eb 1px,transparent 1px),
+    linear-gradient(to bottom,#e5e7eb 1px,transparent 1px);
+    background-size:50px 50px;
+    position:relative;
+    overflow:hidden;
+}
+
+.line-invest{
+    position:absolute;
+    width:100%;
+    height:100%;
+}
+
+.line-invest svg{
+    width:100%;
+    height:100%;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+}
+
+th{
+    text-align:left;
+    background:#f8fafc;
+}
+
+.notice{
+    background:#eff6ff;
+    border-left:5px solid #3b82f6;
+    padding:15px;
+}
+
+.button{
+    display:inline-block;
+    margin-top:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:8px;
+}
+
+.tag{
+    display:inline-block;
+    background:#e0f2fe;
+    color:#0369a1;
+    padding:5px 10px;
+    border-radius:20px;
+    font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1>キッズインベスト β</h1>
+<p>お小遣いとお年玉で学ぶ、はじめての資産運用</p>
+</div>
+
+<div class="container">
+
+<div class="card asset">
+
+<h3>資産総額</h3>
+
+<h1>82,540円</h1>
+
+<p class="plus">
+前月比 +5,420円 (+7.0%)
+</p>
+
+<p>
+総入金額：77,120円
+</p>
+
+<p>
+運用利益：+5,420円
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>資産推移</h2>
+
+<div class="chart">
+
+<div class="line-invest">
+<svg>
+<polyline
+points="0,260 80,250 160,235 240,220 320,180 400,165 480,140 560,120 640,90 720,70"
+fill="none"
+stroke="#2563eb"
+stroke-width="4"/>
+
+<polyline
+points="0,280 80,260 160,240 240,220 320,200 400,180 480,160 560,140 640,120 720,100"
+fill="none"
+stroke="#9ca3af"
+stroke-width="4"
+stroke-dasharray="8"/>
+</svg>
+</div>
+
+</div>
+
+<p>
+🔵 評価額　
+⚪ 元本
+</p>
+
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>毎月積立設定</h2>
+
+<table>
+<tr>
+<th>毎月のお小遣い</th>
+<td>3,000円</td>
+</tr>
+
+<tr>
+<th>積立額</th>
+<td>1,000円</td>
+</tr>
+
+<tr>
+<th>次回積立日</th>
+<td>2027/12/25</td>
+</tr>
+
+<tr>
+<th>約定日</th>
+<td>2027/12/29（2営業日後）</td>
+</tr>
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>ボーナス投資</h2>
+
+<table>
+
+<tr>
+<th>お年玉</th>
+<td>50,000円</td>
+</tr>
+
+<tr>
+<th>祖父母から</th>
+<td>10,000円</td>
+</tr>
+
+<tr>
+<th>夏休みボーナス</th>
+<td>5,000円</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>保有資産</h2>
+
+<table>
+
+<tr>
+<th>指数</th>
+<th>割合</th>
+<th>評価額</th>
+</tr>
+
+<tr>
+<td>オルカン</td>
+<td>50%</td>
+<td>41,270円</td>
+</tr>
+
+<tr>
+<td>NASDAQ100</td>
+<td>30%</td>
+<td>24,762円</td>
+</tr>
+
+<tr>
+<td>FANG+</td>
+<td>20%</td>
+<td>16,508円</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="card">
+
+<h2>今日のマーケット解説</h2>
+
+<div class="notice">
+
+<p>
+NASDAQ100が上昇しました。
+</p>
+
+<p>
+AI関連株の上昇が続いており、
+NVIDIAやMicrosoftなどの大型株が市場を押し上げました。
+</p>
+
+<p>
+その結果、あなたの資産は
+前日より+183円増加しています。
+</p>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>もし別の選択をしていたら？</h2>
+
+<table>
+
+<tr>
+<th>配分</th>
+<th>現在価値</th>
+</tr>
+
+<tr>
+<td>現金100%</td>
+<td>77,120円</td>
+</tr>
+
+<tr>
+<td>オルカン100%</td>
+<td>81,910円</td>
+</tr>
+
+<tr>
+<td>NASDAQ100 100%</td>
+<td>85,430円</td>
+</tr>
+
+<tr>
+<td>FANG+100%</td>
+<td>88,220円</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</body>
+</html>
