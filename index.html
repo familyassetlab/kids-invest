@@ -3,45 +3,64 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>キッズインベスト</title>
 
 <style>
+
 body{
     margin:0;
-    font-family:"Yu Gothic",sans-serif;
     background:#f4f6fa;
+    font-family:"Yu Gothic",sans-serif;
     color:#222;
 }
 
 .header{
     background:#0f172a;
     color:white;
-    padding:20px;
-    text-align:center;
+    padding:18px 30px;
+}
+
+.header h1{
+    margin:0;
+}
+
+nav{
+    background:white;
+    padding:15px 30px;
+    box-shadow:0 2px 6px rgba(0,0,0,.08);
+}
+
+nav a{
+    margin-right:24px;
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
 }
 
 .container{
-    max-width:1100px;
+    max-width:1200px;
     margin:auto;
-    padding:20px;
+    padding:25px;
 }
 
 .card{
     background:white;
-    border-radius:12px;
-    padding:20px;
+    border-radius:16px;
+    padding:24px;
     margin-bottom:20px;
     box-shadow:0 2px 8px rgba(0,0,0,.08);
 }
 
-.asset{
-    text-align:center;
+.summary{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
 }
 
-.asset h1{
-    font-size:52px;
-    margin:0;
-    color:#0f172a;
+.big-number{
+    font-size:36px;
+    font-weight:bold;
 }
 
 .plus{
@@ -49,31 +68,24 @@ body{
     font-weight:bold;
 }
 
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:20px;
-}
-
 .chart{
     height:300px;
+    position:relative;
     background:
     linear-gradient(to right,#e5e7eb 1px,transparent 1px),
     linear-gradient(to bottom,#e5e7eb 1px,transparent 1px);
     background-size:50px 50px;
-    position:relative;
-    overflow:hidden;
 }
 
-.line-invest{
-    position:absolute;
+.chart svg{
     width:100%;
     height:100%;
 }
 
-.line-invest svg{
-    width:100%;
-    height:100%;
+.assets{
+    display:grid;
+    grid-template-columns:350px 1fr;
+    gap:30px;
 }
 
 table{
@@ -88,32 +100,21 @@ th,td{
 
 th{
     text-align:left;
-    background:#f8fafc;
+    background:#f9fafb;
 }
 
-.notice{
-    background:#eff6ff;
-    border-left:5px solid #3b82f6;
-    padding:15px;
+.center{
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
-.button{
-    display:inline-block;
-    margin-top:10px;
-    background:#2563eb;
-    color:white;
-    text-decoration:none;
-    padding:10px 20px;
-    border-radius:8px;
+@media(max-width:800px){
+
+.assets{
+    grid-template-columns:1fr;
 }
 
-.tag{
-    display:inline-block;
-    background:#e0f2fe;
-    color:#0369a1;
-    padding:5px 10px;
-    border-radius:20px;
-    font-size:12px;
 }
 </style>
 </head>
@@ -121,29 +122,34 @@ th{
 <body>
 
 <div class="header">
-<h1>キッズインベスト β</h1>
-<p>お小遣いとお年玉で学ぶ、はじめての資産運用</p>
+<h1>キッズインベスト</h1>
 </div>
+
+<nav>
+<a href="index.html">ホーム</a>
+<a href="invest-setting.html">積立設定</a>
+<a href="bonus.html">ボーナス投資</a>
+<a href="withdraw.html">取り崩し設定</a>
+</nav>
 
 <div class="container">
 
-<div class="card asset">
+<div class="summary">
 
+<div class="card">
 <h3>資産総額</h3>
+<div class="big-number">82,540円</div>
+</div>
 
-<h1>82,540円</h1>
+<div class="card">
+<h3>運用利益</h3>
+<div class="big-number plus">+5,420円</div>
+</div>
 
-<p class="plus">
-前月比 +5,420円 (+7.0%)
-</p>
-
-<p>
-総入金額：77,120円
-</p>
-
-<p>
-運用利益：+5,420円
-</p>
+<div class="card">
+<h3>総入金額</h3>
+<div class="big-number">77,120円</div>
+</div>
 
 </div>
 
@@ -153,22 +159,24 @@ th{
 
 <div class="chart">
 
-<div class="line-invest">
 <svg>
-<polyline
-points="0,260 80,250 160,235 240,220 320,180 400,165 480,140 560,120 640,90 720,70"
-fill="none"
-stroke="#2563eb"
-stroke-width="4"/>
 
 <polyline
-points="0,280 80,260 160,240 240,220 320,200 400,180 480,160 560,140 640,120 720,100"
+points="0,260 100,250 200,240 300,220 400,190 500,170 600,140 700,110 800,80"
+fill="none"
+stroke="#2563eb"
+stroke-width="4"
+/>
+
+<polyline
+points="0,280 100,260 200,240 300,220 400,200 500,180 600,160 700,140 800,120"
 fill="none"
 stroke="#9ca3af"
 stroke-width="4"
-stroke-dasharray="8"/>
+stroke-dasharray="8"
+/>
+
 </svg>
-</div>
 
 </div>
 
@@ -179,153 +187,76 @@ stroke-dasharray="8"/>
 
 </div>
 
-<div class="grid">
-
 <div class="card">
 
-<h2>毎月積立設定</h2>
+<h2>資産配分</h2>
 
-<table>
-<tr>
-<th>毎月のお小遣い</th>
-<td>3,000円</td>
-</tr>
+<div class="assets">
 
-<tr>
-<th>積立額</th>
-<td>1,000円</td>
-</tr>
+<div class="center">
 
-<tr>
-<th>次回積立日</th>
-<td>2027/12/25</td>
-</tr>
+<svg width="250" height="250">
 
-<tr>
-<th>約定日</th>
-<td>2027/12/29（2営業日後）</td>
-</tr>
-</table>
+<circle
+cx="125"
+cy="125"
+r="100"
+fill="transparent"
+stroke="#22c55e"
+stroke-width="40"
+stroke-dasharray="565 63"
+transform="rotate(-90 125 125)"
+/>
+
+<circle
+cx="125"
+cy="125"
+r="100"
+fill="transparent"
+stroke="#3b82f6"
+stroke-width="40"
+stroke-dasharray="63 565"
+stroke-dashoffset="-565"
+transform="rotate(-90 125 125)"
+/>
+
+</svg>
 
 </div>
 
-<div class="card">
-
-<h2>ボーナス投資</h2>
-
-<table>
-
-<tr>
-<th>お年玉</th>
-<td>50,000円</td>
-</tr>
-
-<tr>
-<th>祖父母から</th>
-<td>10,000円</td>
-</tr>
-
-<tr>
-<th>夏休みボーナス</th>
-<td>5,000円</td>
-</tr>
-
-</table>
-
-</div>
-
-</div>
-
-<div class="card">
-
-<h2>保有資産</h2>
+<div>
 
 <table>
 
 <tr>
-<th>指数</th>
+<th>資産</th>
 <th>割合</th>
 <th>評価額</th>
 </tr>
 
 <tr>
 <td>オルカン</td>
-<td>50%</td>
-<td>41,270円</td>
+<td>90%</td>
+<td>74,286円</td>
 </tr>
 
 <tr>
 <td>NASDAQ100</td>
-<td>30%</td>
-<td>24,762円</td>
+<td>10%</td>
+<td>8,254円</td>
 </tr>
 
 <tr>
 <td>FANG+</td>
-<td>20%</td>
-<td>16,508円</td>
+<td>0%</td>
+<td>0円</td>
 </tr>
 
 </table>
 
 </div>
 
-<div class="card">
-
-<h2>今日のマーケット解説</h2>
-
-<div class="notice">
-
-<p>
-NASDAQ100が上昇しました。
-</p>
-
-<p>
-AI関連株の上昇が続いており、
-NVIDIAやMicrosoftなどの大型株が市場を押し上げました。
-</p>
-
-<p>
-その結果、あなたの資産は
-前日より+183円増加しています。
-</p>
-
 </div>
-
-</div>
-
-<div class="card">
-
-<h2>もし別の選択をしていたら？</h2>
-
-<table>
-
-<tr>
-<th>配分</th>
-<th>現在価値</th>
-</tr>
-
-<tr>
-<td>現金100%</td>
-<td>77,120円</td>
-</tr>
-
-<tr>
-<td>オルカン100%</td>
-<td>81,910円</td>
-</tr>
-
-<tr>
-<td>NASDAQ100 100%</td>
-<td>85,430円</td>
-</tr>
-
-<tr>
-<td>FANG+100%</td>
-<td>88,220円</td>
-</tr>
-
-</table>
 
 </div>
 
