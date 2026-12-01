@@ -2,42 +2,71 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>取り崩し設定</title>
+
 <style>
 
 body{
-font-family:"Yu Gothic";
-background:#f4f6fa;
-padding:30px;
+    font-family:"Yu Gothic",sans-serif;
+    background:#f4f6fa;
+    padding:30px;
+    color:#222;
 }
 
 .card{
-background:white;
-padding:30px;
-border-radius:16px;
-max-width:900px;
-margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:16px;
+    max-width:900px;
+    margin:auto;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
 }
 
-input{
-padding:10px;
-width:200px;
+h1{
+    margin-top:0;
 }
 
 table{
-width:100%;
+    width:100%;
+    border-collapse:collapse;
 }
 
 td{
-padding:15px;
+    padding:16px;
+    border-bottom:1px solid #eee;
+}
+
+input,select{
+    padding:10px;
+    width:220px;
 }
 
 button{
-background:#2563eb;
-color:white;
-padding:12px 24px;
-border:none;
-border-radius:8px;
+    margin-top:25px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.back{
+    display:inline-block;
+    margin-bottom:20px;
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:bold;
+}
+
+.notice{
+    background:#eff6ff;
+    border-left:4px solid #3b82f6;
+    padding:12px;
+    margin-top:20px;
+    border-radius:6px;
 }
 
 </style>
@@ -45,7 +74,9 @@ border-radius:8px;
 
 <body>
 
-<a href="index.html">←ホームへ戻る</a>
+<a class="back" href="index.html">
+← ホームへ戻る
+</a>
 
 <div class="card">
 
@@ -54,31 +85,47 @@ border-radius:8px;
 <table>
 
 <tr>
-<td>毎月の取り崩し額</td>
-<td><input value="300"> 円</td>
+<td>取り崩し方法</td>
+<td>
+<select>
+<option>毎月定額</option>
+<option>一括取り崩し</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>金額</td>
+<td>
+<input type="number" value="300"> 円
+</td>
 </tr>
 
 <tr>
 <td>支給日</td>
-<td><input value="25"> 日</td>
+<td>
+<input type="date">
+</td>
 </tr>
 
 <tr>
-<td>支払方法</td>
+<td>受取予定日</td>
 <td>
-<select>
-<option>毎月定額</option>
-<option>利益のみ</option>
-<option>自由入力</option>
-</select>
+支給申請から2営業日後
 </td>
 </tr>
 
 </table>
 
-<br>
+<button>
+取り崩しを設定
+</button>
 
-<button>保存</button>
+<div class="notice">
+
+現在の資産：82,540円
+
+</div>
 
 </div>
 
